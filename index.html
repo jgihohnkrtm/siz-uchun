@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffdbde">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Siz uchun yozilgan bir maktub.">
+  <title>Siz uchun ❤️</title>
+  <link rel="icon" href="assets/qulf.webp" type="image/webp">
+  <link rel="preload" href="assets/Mehr.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="sealed.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21.5C9 18.8 1 13.5 1 7.7 1 1.8 8.3.1 12 5.5 15.7.1 23 1.8 23 7.7 23 13.5 15 18.8 12 21.5Z"/></symbol>
+      <symbol id="key" viewBox="0 0 24 24"><path d="M13.6 11.5a5.9 5.9 0 1 0-1.2-6.1 5.9 5.9 0 0 0 1.2 6.1ZM13 11 2.5 21.5m3.7-3.7 2.5 2.5m.5-5.5 2 2"/><circle cx="18.9" cy="5.3" r="1.1" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="lock" viewBox="0 0 24 24"><rect x="4.7" y="10" width="14.6" height="11.6" rx="3"/><path d="M7.7 10V6.8a4.3 4.3 0 0 1 8.6 0V10M12 14.3v2.8"/></symbol>
+      <symbol id="note" viewBox="0 0 24 24"><path d="M9 17V5.25L20 3v11.5M9 8.5l11-2.3"/><ellipse cx="5.9" cy="17.8" rx="3.1" ry="2.6" transform="rotate(-20 5.9 17.8)"/><ellipse cx="16.9" cy="15.4" rx="3.1" ry="2.6" transform="rotate(-20 16.9 15.4)"/></symbol>
+      <symbol id="spark" viewBox="0 0 22 28"><path d="M11 0C13 11 13 11 22 14 13 16 13 17 11 28 9 17 9 16 0 14 9 11 9 11 11 0Z"/></symbol>
+      <symbol id="flourish" viewBox="0 0 178 23">
+        <g class="trace" stroke-width=".9"><path d="M4 12h40c14 0 16-8 20-6 6 4-8 11-11 8-3-3 5-6 12-2 5 3 8 3 11 1m98-1h-40c-14 0-16-8-20-6-6 4 8 11 11 8 3-3-5-6-12-2-5 3-8 3-11 1"/></g>
+        <circle cx="2" cy="12" r="1.45"/><circle cx="176" cy="12" r="1.45"/>
+        <use href="#heart" x="81" y="4" width="16" height="16"/>
+      </symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    </defs>
+  </svg>
+  <div class="sky" aria-hidden="true"></div>
+  <div id="drifting" aria-hidden="true"></div>
+  <div id="bursts" aria-hidden="true"></div>
+  <audio id="sound" preload="metadata" loop src="assets/kuy.mp3"></audio>
+  <div class="tools">
+    <button id="relock" class="pill" aria-label="Sahifani qayta qulflash" title="Sahifani qayta qulflash" hidden><svg class="trace"><use href="#lock"/></svg><span>Qulflash</span></button>
+    <button id="music" class="pill" aria-label="Musiqani yoqish" aria-pressed="false">
+      <svg class="trace" aria-hidden="true"><use href="#note"/></svg>
+      <span>Musiqa</span>
+      <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+  </div>
+  <main>
+    <section id="gate" class="screen" aria-labelledby="heading">
+      <div class="opening">
+        <div class="charm" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+          <img width="150" height="150" src="assets/qulf.webp" alt="" fetchpriority="high" draggable="false">
+        </div>
+        <h1 class="calligraphy" tabindex="-1" id="heading">Siz uchun</h1>
+        <form id="date-form" novalidate autocomplete="off">
+          <p id="date-label">Tug‘ilgan sanangizni kiriting</p>
+          <div class="fields" role="group" aria-labelledby="date-label" aria-describedby="date-error">
+            <input id="day" type="text" inputmode="numeric" aria-label="Kun" enterkeyhint="next" maxlength="2" placeholder="Kun" required>
+            <span aria-hidden="true">/</span>
+            <input id="month" type="text" inputmode="numeric" aria-label="Oy" enterkeyhint="next" maxlength="2" placeholder="Oy" required>
+            <span aria-hidden="true">/</span>
+            <input id="year" type="text" inputmode="numeric" aria-label="Yil" enterkeyhint="done" maxlength="4" placeholder="Yil" required>
+          </div>
+          <button id="unlock" type="submit">
+            <svg aria-hidden="true" class="trace"><use href="#key"/></svg><span>Qulfni ochish</span>
+          </button>
+          <div class="feedback">
+            <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+            <p id="date-error" aria-live="polite"></p>
+          </div>
+        </form>
+        <noscript>Maktubni ochish uchun brauzeringizda JavaScript’ni yoqing.</noscript>
+      </div>
+    </section>
+
+    <section id="dedication" class="screen" aria-labelledby="recipient" hidden>
+      <div class="invitation">
+        <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+        <h1 class="calligraphy" id="recipient" tabindex="-1"></h1>
+        <p id="intro"></p>
+        <div class="stage">
+          <button class="envelope" id="mail" aria-label="Muhrni ochib, maktubni o‘qish">
+            <span class="envelope-body" aria-hidden="true">
+              <span class="lining"></span>
+              <span class="slip"><svg><use href="#heart"/></svg></span>
+              <span class="pocket left-wing"></span><span class="pocket right-wing"></span>
+              <span class="apron"><span></span></span>
+              <span class="fold">
+                <span class="face outside"><span></span></span>
+                <span class="face inside"></span>
+              </span>
+              <span class="seal"></span>
+              <span class="texture"></span>
+            </span>
+          </button>
+        </div>
+        <p class="mail-hint" id="hint">Konvertni bosing</p>
+      </div>
+    </section>
+
+    <section id="reading" class="screen" aria-label="Maktub" hidden>
+      <article class="paper">
+        <div class="paper-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button class="close" id="close" aria-label="Maktubni yopish" title="Maktubni yopish"><svg class="trace"><use href="#cross"/></svg></button>
+        <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+        <p id="message" tabindex="-1"></p>
+        <div class="signature">
+          <p>Sevgi bilan,</p>
+          <p id="sender" class="calligraphy"></p>
+        </div>
+        <div class="secret-box">
+          <div class="foil">
+            <p id="secret" aria-hidden="true"></p>
+            <canvas id="scratch" role="button" aria-label="Sirli xabarni ochish" aria-describedby="how" tabindex="0"></canvas>
+          </div>
+          <div class="caption">
+            <p id="how">Sirni bilish uchun ustini ishqalang</p>
+            <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <div id="status" role="status" class="sr-only"></div>
+  <p id="notice" role="status" hidden></p>
+</body>
+</html>

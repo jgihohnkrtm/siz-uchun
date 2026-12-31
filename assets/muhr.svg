@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="edge" x2=".24" y2="1">
+<stop stop-color="#ff7661"/><stop offset=".22" stop-color="#ca212f"/><stop offset=".72" stop-color="#a51023"/><stop offset="1" stop-color="#66091e"/>
+</linearGradient>
+<radialGradient id="wax" cx=".36" cy=".21" r=".87">
+<stop stop-color="#ff6557"/><stop offset=".3" stop-color="#df2a3d"/><stop offset=".74" stop-color="#b80c20"/><stop offset=".88" stop-color="#98061c"/><stop offset=".94" stop-color="#c92334"/><stop offset="1" stop-color="#790819"/>
+</radialGradient>
+<linearGradient id="face" x2=".35" y2="1">
+<stop stop-color="#8b0b1c"/><stop offset=".16" stop-color="#c61627"/><stop offset=".52" stop-color="#df2536"/><stop offset=".92" stop-color="#d81d2b"/><stop offset="1" stop-color="#ff6c56"/>
+</linearGradient>
+<linearGradient id="pink" x2=".35" y2="1">
+<stop stop-color="#ff8f79"/><stop offset=".12" stop-color="#ff5144"/><stop offset=".5" stop-color="#dc172c"/><stop offset="1" stop-color="#960416"/>
+</linearGradient>
+<path id="blob" d="M61 6C78 4 79 11 92 13S107 25 112 34Q122 42 121 61C123 72 117 78 113 90S98 106 89 112S66 117 56 119C46 121 40 113 31 111S20 101 17 94S4 81 6 68Q2 55 10 44C11 35 16 24 26 19C30 13 40 10 46 11S54 6 61 6Z"/>
+<path id="h" d="M64 87C57 79 40 69 40 56 40 41 56 39 64 51 73 38 88 43 88 56 88 69 72 80 64 87Z"/>
+</defs>
+<use href="#blob" fill="#770419" y="3"/>
+<use href="#blob" fill="url(#wax)" stroke="url(#edge)" stroke-width="2"/>
+<circle cx="64" cy="63" r="44" stroke="#8f041b" stroke-width="4" fill="#be0826"/>
+<circle cx="64" cy="62" r="44" fill="url(#face)" stroke="url(#pink)" stroke-width="3"/>
+<circle cx="64" cy="63" r="37.9" fill="none" stroke="#8c041d" stroke-width="1.7"/>
+<circle cx="64" cy="64" r="37.9" fill="none" stroke="#ff7667" stroke-width="1.35"/>
+<use href="#h" fill="#88051b" stroke="#8e051b" stroke-width="2.2" y="2"/>
+<use href="#h" fill="url(#pink)" stroke="url(#edge)" stroke-width="1.4"/>
+<path d="M45 54Q48 42 58 49M69 50Q76 43 82 50M29 31Q42 14 66 17" fill="none" stroke="#ffbea0" stroke-width="2.1" stroke-linecap="round" opacity=".67"/>
+</svg>
